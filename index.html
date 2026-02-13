@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plumber Dash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="title">
+      <div class="brand">Plumber Dash</div>
+      <div class="subtitle">Arcade Sprint Challenge</div>
+    </header>
+
+    <main class="game-shell">
+      <div class="hud">
+        <div id="hud-score">Score 0000</div>
+        <div id="hud-coins">Coins 0</div>
+        <div id="hud-time">Time 000</div>
+      </div>
+      <div class="controls-bar">
+        <button id="mode-toggle" class="mode-toggle" type="button">
+          Mode: Human
+        </button>
+        <div class="mic-readout">
+          <div id="mic-status" class="mic-status">Mic: Off</div>
+          <div id="voice-command" class="voice-command">Command: -</div>
+        </div>
+      </div>
+      <canvas id="game" width="960" height="540"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <div id="overlay-title" class="overlay-title">Press Enter</div>
+          <div id="overlay-subtitle" class="overlay-subtitle">
+            <b> Arrow keys or A/D to move. Space / Up / W to jump.</b>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="foot">
+      <b>Press Enter to start. Press T for voice mode.</b>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
